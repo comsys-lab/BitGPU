@@ -1,0 +1,43 @@
+# ===== 개인/시스템 파일 (홈 디렉토리에서 섞여 들어온 것) =====
+.bash_history
+.wget-hsts
+.nv/
+.ssh/
+*.log
+
+# ===== 빌드 산출물 (소스에서 재생성됨, 올리면 안 됨) =====
+*.o
+*.a
+*.so
+*.so.*
+build/
+lib/gcc-*/
+bin/
+
+# gpgpu-sim 빌드 디렉토리
+simulator-remodeled/gpu-simulator/gpgpu-sim/build/
+simulator-remodeled/gpu-simulator/gpgpu-sim/lib/
+
+# ===== 시뮬레이션/실험 중간 산출물 =====
+*.out
+*.err
+massif.*
+*_valgrind.*
+stats_output_*
+sim_run_*
+hw_run/
+spot/
+
+# ===== 데이터/캐시 =====
+*.csv
+*.csv#
+*.png
+*.DS_Store*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===== 환경 설정 =====
+env-setup/
+*.env
+.env
